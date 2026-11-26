@@ -16,3 +16,5 @@ HTTP 与 Bolt 默认使用明文协议，请限制访问范围。修改管理员
 图数据、事务日志和初始凭据保存在容器内的 `/data`，可在 TOS Docker 管理器查看挂载来源。备份前停止应用，并复制整个数据目录，限制副本访问权限。[Neo4j 备份与恢复](https://neo4j.com/docs/operations-manual/5/backup-restore/)
 
 安装包与校验文件随 [GitHub Release](https://github.com/LuYifei-TOS-Apps/tos-neo4j/releases) 提供。Neo4j 社区版遵循 [GPLv3](https://github.com/neo4j/neo4j/blob/5.26.33/LICENSE.txt)。
+
+[隐私政策 / Privacy policy](PRIVACY.md)
