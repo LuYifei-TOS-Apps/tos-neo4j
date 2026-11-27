@@ -5,7 +5,7 @@
 ## 连接
 
 1. 启动 Docker Engine 和 Neo4j，等容器状态健康。首次创建数据库可能需要一段时间。
-2. 在 TOS Docker 管理器打开 Neo4j 容器的 root 终端，执行 `cut -d / -f 2 /data/.tos-neo4j-auth`，取得首次启动生成的口令。
+2. 在 TOS Docker 管理器打开 Neo4j 容器终端，执行 `cut -d / -f 2 /data/.tos-neo4j-auth`，取得首次启动生成的口令。
 3. 打开 TOS 桌面入口，或在可信网络中访问 `http://<NAS-IP>:17474/browser/`。在 Neo4j Browser 的连接对话框填写 `bolt://<NAS-IP>:17687`，使用用户名 `neo4j` 和上述口令。其他 Bolt 客户端使用相同地址。
 4. 登录后运行 `RETURN 1 AS result` 验证 Cypher 查询。
 
